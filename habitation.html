@@ -1,0 +1,90 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secteur de Habitation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: blue;
+        }
+        .container {
+            background-color: yellow;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .button-group button {
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        .button-group button:hover {
+            background-color: #0056b3;
+        }
+        #message {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Secteur d' habitation</h1>
+        <div class="button-group">
+            <button id="usineModerne">Usine moderne</button>
+            <button id="chantierImmeuble">Chantier d'immeuble</button>
+            <button id="serviceImmobilier">Service immobilier</button>
+        </div>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        // Sélection des boutons
+        const usineModerneBtn = document.getElementById('usineModerne');
+        const chantierImmeubleBtn = document.getElementById('chantierImmeuble');
+        const serviceImmobilierBtn = document.getElementById('serviceImmobilier');
+        const messageDisplay = document.getElementById('message');
+
+        // Ajout des écouteurs d'événements
+        usineModerneBtn.addEventListener('click', () => {
+            messageDisplay.textContent = "Vous avez cliqué sur 'Usine moderne'.";
+            window.location.href = 'usinemoderne.html'; 
+            // Ici, vous pouvez ajouter du code pour afficher du contenu spécifique à "Usine moderne"
+        });
+
+        chantierImmeubleBtn.addEventListener('click', () => {
+            messageDisplay.textContent = "Vous avez cliqué sur 'Chantier d'immeuble'.";
+            window.location.href = 'chantier.html'; 
+            // Ici, vous pouvez ajouter du code pour afficher du contenu spécifique à "Chantier d'immeuble"
+        });
+
+        serviceImmobilierBtn.addEventListener('click', () => {
+            messageDisplay.textContent = "Vous avez cliqué sur 'Service immobilier'.";
+            window.location.href = 'investisement.html'; 
+            // Ici, vous pouvez ajouter du code pour afficher du contenu spécifique à "Service immobilier"
+        });
+    </script>
+</body>
+</html>
